@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediksi Gambar</title>
+</head>
+<body>
+    <h2>Upload Gambar</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file">
+        <button type="submit">Prediksi</button>
+    </form>
+
+    {% if image_path %}
+        <h3>Gambar:</h3>
+        <img src="{{ image_path }}" width="200">
+    {% endif %}
+
+    {% if prediction %}
+        <h3>Hasil Prediksi: {{ prediction }}</h3>
+    {% endif %}
+</body>
+</html>
